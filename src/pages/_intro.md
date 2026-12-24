@@ -1,7 +1,3 @@
-+++
-title = "About"
-+++
-
 I'm a Software Developer from Germany working at [SAP](https://www.youtube.com/shorts/AJJr_XWzzco), the largest European Software Company. At SAP I'm currently working on [Joule](https://www.youtube.com/watch?v=on6jg4bsJnA), SAP’s AI app.
 
 You can find me on
