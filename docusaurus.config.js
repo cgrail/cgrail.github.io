@@ -1,6 +1,3 @@
-const repository = 'https://github.com/cgrail/cgrail.github.io';
-const editUrl = `${repository}/edit/main/`;
-
 /** @type {import('@docusaurus/types').Config} */
 export default {
   title: '~/cgrail',
@@ -15,8 +12,7 @@ export default {
   presets: [
     ['classic', {
       docs: false,
-      blog: { blogTitle: 'Blog', blogDescription: 'Blog of Christian Grail', editUrl, onUntruncatedBlogPosts: 'ignore' },
-      pages: { editUrl },
+      blog: { blogTitle: 'Blog', blogDescription: 'Blog of Christian Grail', onUntruncatedBlogPosts: 'ignore' },
     }],
   ],
   themeConfig: {
