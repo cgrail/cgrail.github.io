@@ -1,5 +1,5 @@
 ---
-title: "Code Grail: a secure sandbox for all of your projects in one window"
+title: "Code Grail: secure sandboxes for all of your projects in one window"
 description: Code Grail is a Mac app that gives each Git project and worktree its own VS Code in its own sandbox.
 slug: code-grail
 tags: [AI, Git, macOS]
