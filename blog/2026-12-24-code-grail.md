@@ -2,6 +2,7 @@
 title: "Code Grail: secure sandboxes for all of your projects in one window"
 description: Code Grail is a Mac app that gives each Git project and worktree its own VS Code in its own sandbox.
 slug: code-grail
+image: /img/code-grail-sketch.jpg
 tags: [AI, Git, macOS]
 ---
 
@@ -40,6 +41,8 @@ When Claude Code waits for you or is done, its folder shows a bell in the sideba
 ## One sandbox for each worktree
 
 Each worktree gets its own VS Code, and that VS Code runs in its own sandbox. You select the kind of sandbox for each folder.
+
+![A hand-drawn sketch of Code Grail: two projects and a pull request worktree, each in its own sandbox, without access to Downloads, Photos or other projects](/img/code-grail-sketch.jpg)
 
 **Mac Sandbox** is the default for a new project. VS Code and the agent run on your Mac, in the sandbox that is part of macOS. It starts in seconds and uses the tools you already have, like Homebrew and Node.js, but it cannot change them. An agent in there can change its worktree and the `.git` folder of the project. It cannot read your personal files, your other projects or the Keychain.
 
