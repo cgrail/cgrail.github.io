@@ -13,6 +13,7 @@ export default {
     ['classic', {
       docs: false,
       blog: { blogTitle: 'Blog', blogDescription: 'Blog of Christian Grail', onUntruncatedBlogPosts: 'ignore' },
+      theme: { customCss: './src/css/custom.css' },
     }],
   ],
   themeConfig: {
@@ -23,8 +24,6 @@ export default {
         { to: '/blog/', label: 'Blog' },
         { to: '/projects/', label: 'Projects' },
         { to: '/about/', label: 'About' },
-        { href: 'https://github.com/cgrail', label: 'GitHub', position: 'right' },
-        { href: 'https://grails.de/blog/atom.xml', label: 'Feed', position: 'right' },
       ],
     },
   },

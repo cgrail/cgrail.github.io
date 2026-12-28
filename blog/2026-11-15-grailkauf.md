@@ -2,6 +2,7 @@
 title: "Grailkauf: a shopping list that learns your supermarket"
 description: A shared shopping list for iPhone, Apple Watch and Mac that sorts itself in the order in which you pick up your items.
 slug: grailkauf
+icon: /img/projects/grailkauf.png
 date: 2026-11-15T17:19:37Z
 tags: [iOS, watchOS, macOS]
 ---

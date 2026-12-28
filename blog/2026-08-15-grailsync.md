@@ -2,6 +2,7 @@
 title: "GrailSync: see what rsync will do before it does it"
 description: A Mac app that compares a folder on your Mac with a folder on a server and shows every change before it syncs.
 slug: grailsync
+icon: /img/projects/grailsync.png
 date: 2026-08-15T16:51:14Z
 tags: [macOS, rsync]
 ---

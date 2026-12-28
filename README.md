@@ -15,4 +15,4 @@ The website [grails.de](https://grails.de) uses [Docusaurus](https://docusaurus.
 - `npm start` starts a local server with live reload.
 - `npm run build` builds the website into `build`.
 
-Posts are in `blog`, and pages are in `src/pages`. A push to `main` publishes the website.
+Posts are in `blog`, pages are in `src/pages`, and styles are in `src/css/custom.css`. The `icon` of a post is an image path or an emoji, and shows beside the title. The `cover` of a post is an image path, and shows below the title in the blog list. A push to `main` publishes the website.

@@ -2,6 +2,7 @@
 title: "Electro Car Racer: 90s racing with electric cars"
 description: A browser racing game in the style of the 80s and 90s, with split screen, online races and a chiptune soundtrack.
 slug: electro-car-racer
+icon: 🏎️
 date: 2026-10-03T21:56:06Z
 tags: [Games, JavaScript]
 ---

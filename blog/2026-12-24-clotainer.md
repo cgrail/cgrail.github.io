@@ -2,6 +2,8 @@
 title: "clotainer: secure sandboxes for your coding agents"
 description: clotainer is a Mac app that runs coding agents in sandboxes, so they cannot read your personal files or your other projects.
 slug: clotainer
+icon: /img/projects/clotainer.png
+cover: /img/clotainer-sketch.jpg
 image: /img/clotainer-sketch.jpg
 tags: [AI, Git, macOS]
 ---

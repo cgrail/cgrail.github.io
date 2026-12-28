@@ -2,6 +2,8 @@
 title: "Muscle Grail: a gym tracker that needs no internet"
 description: Plan your training on the Mac and log every set on your iPhone or Apple Watch, even in a basement without signal.
 slug: muscle-grail
+icon: /img/projects/muscle-grail.png
+cover: /img/muscle-grail.png
 date: 2026-10-25T12:15:13Z
 tags: [iOS, watchOS, macOS]
 image: /img/muscle-grail.png

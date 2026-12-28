@@ -1,0 +1,273 @@
+/* Colors come from the portrait: navy shirt, warm skin tone, black ink. */
+:root {
+  --ifm-color-primary: #2f4a9e;
+  --ifm-color-primary-dark: #2a438e;
+  --ifm-color-primary-darker: #283f86;
+  --ifm-color-primary-darkest: #21346f;
+  --ifm-color-primary-light: #3451ae;
+  --ifm-color-primary-lighter: #3755b6;
+  --ifm-color-primary-lightest: #4263c8;
+  --ifm-font-color-base: #1a2138;
+  --ifm-heading-font-weight: 800;
+  --ifm-line-height-base: 1.7;
+  --ifm-code-border-radius: 0.4rem;
+  --ifm-pre-border-radius: 0.75rem;
+  --ifm-navbar-height: 5rem;
+  --ifm-navbar-shadow: none;
+  --site-ink: #1a2138;
+  --site-skin: #f9c3a6;
+  --site-skin-dot: #ee9c78;
+  --site-bar: rgb(255 255 255 / 80%);
+  --site-line: rgb(26 33 56 / 14%);
+  --site-active: rgb(47 74 158 / 11%);
+}
+
+html[data-theme='dark'] {
+  --ifm-color-primary: #a9baff;
+  --ifm-color-primary-dark: #859dff;
+  --ifm-color-primary-darker: #738eff;
+  --ifm-color-primary-darkest: #3d62ff;
+  --ifm-color-primary-light: #cdd7ff;
+  --ifm-color-primary-lighter: #dfe6ff;
+  --ifm-color-primary-lightest: #fff;
+  --ifm-font-color-base: #e4e8f7;
+  --ifm-background-color: #121930;
+  --ifm-background-surface-color: #1a2340;
+  --site-bar: rgb(30 40 72 / 80%);
+  --site-line: rgb(228 232 247 / 16%);
+  --site-active: rgb(169 186 255 / 16%);
+}
+
+h1, h2, h3 {
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+:focus-visible {
+  outline: 3px solid var(--ifm-color-primary);
+  outline-offset: 2px;
+}
+
+/* Top bar: the strip is see-through and lets clicks pass, only the inner pill is visible. */
+.navbar {
+  background: none;
+  padding: 0.75rem 1rem;
+  pointer-events: none;
+}
+
+.navbar > * {
+  pointer-events: auto;
+}
+
+/* The blur stays off .navbar, because it would break the fixed mobile menu inside it. */
+.navbar__inner {
+  align-items: center;
+  backdrop-filter: blur(16px) saturate(1.6);
+  background: var(--site-bar);
+  border: 1px solid var(--site-line);
+  border-radius: 999px;
+  flex-wrap: nowrap;
+  padding: 0 0.5rem;
+  position: relative;
+}
+
+.navbar__title {
+  font-family: var(--ifm-font-family-monospace);
+}
+
+.navbar__link {
+  border-radius: 999px;
+  font-size: 0.95rem;
+}
+
+.navbar__link:hover,
+.navbar__link--active {
+  background: var(--site-active);
+}
+
+@media (min-width: 997px) {
+  .navbar__inner {
+    gap: 0.25rem;
+    margin: 0 auto;
+    padding-left: 1.25rem;
+    width: fit-content;
+  }
+
+  .navbar__items {
+    flex: none;
+    gap: 0.25rem;
+  }
+}
+
+@media (max-width: 996px) {
+  .navbar__items:first-child {
+    justify-content: center;
+  }
+
+  .navbar__toggle {
+    left: 1rem;
+    margin: 0;
+    position: absolute;
+  }
+
+  .navbar__brand {
+    margin: 0;
+  }
+}
+
+.markdown img,
+.markdown iframe,
+article iframe {
+  border-radius: 0.75rem;
+}
+
+.blog-list-page article h2 {
+  font-size: clamp(1.75rem, 5vw, 2.25rem);
+  line-height: 1.15;
+}
+
+/* Pages without a table of contents */
+.home article,
+.about article {
+  margin: 0 auto;
+  max-width: 60rem;
+}
+
+.about article {
+  max-width: 42rem;
+}
+
+.home article {
+  align-items: center;
+  display: grid;
+  gap: 2rem 4rem;
+  grid-template-columns: 1fr 20rem;
+  padding: 4rem 0;
+}
+
+.home h1 {
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  line-height: 1.05;
+}
+
+/* The portrait is a transparent comic drawing, so it gets a comic panel with print dots. */
+img.portrait {
+  background: radial-gradient(var(--site-skin-dot) 22%, transparent 24%) 0 0 / 12px 12px var(--site-skin);
+  border: 4px solid var(--site-ink);
+  border-radius: 1.5rem;
+  display: block;
+  height: auto;
+  width: 100%;
+}
+
+.about .portrait {
+  margin: 0 auto 2rem;
+  max-width: 14rem;
+}
+
+@media (min-width: 577px) {
+  .about .portrait {
+    float: left;
+    margin: 0.4rem 2rem 1rem 0;
+  }
+
+  .about h2 {
+    clear: left;
+  }
+}
+
+.home .actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 2rem;
+}
+
+.home .button {
+  border-radius: 999px;
+}
+
+html[data-theme='dark'].home .button--primary,
+html[data-theme='dark'].home .button--secondary {
+  color: var(--site-ink);
+}
+
+@media (max-width: 768px) {
+  .home article {
+    grid-template-columns: 1fr;
+    padding: 0 0 2rem;
+    text-align: center;
+  }
+
+  .home .portrait {
+    margin: 0 auto;
+    max-width: 14rem;
+    order: -1;
+  }
+
+  .home ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .home .actions .button {
+    flex: 1;
+  }
+}
+
+/* Projects and blog posts: an app icon, or an emoji tile if there is no icon, beside each entry */
+.projects article li img,
+.post-title img,
+.emoji {
+  border-radius: 22.5%;
+  flex: none;
+  height: 4rem;
+  width: 4rem;
+}
+
+.emoji {
+  background: var(--site-active);
+  display: grid;
+  font-size: 2rem;
+  place-items: center;
+}
+
+.post-cover img {
+  border: 1px solid var(--site-line);
+  border-radius: 1rem;
+  display: block;
+  margin-bottom: 1.5rem;
+  width: 100%;
+}
+
+.post-title {
+  align-items: center;
+  display: flex;
+  gap: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.post-title > :last-child {
+  margin: 0;
+  min-width: 0;
+}
+
+.projects article ul {
+  list-style: none;
+  padding: 0;
+}
+
+.projects article li {
+  margin-bottom: 1.5rem;
+  min-height: 4rem;
+  overflow-wrap: anywhere;
+  padding-left: 5.25rem;
+  position: relative;
+}
+
+.projects article li img,
+.projects .emoji {
+  left: 0;
+  position: absolute;
+  top: 0.25rem;
+}

@@ -2,6 +2,8 @@
 title: "MECH VS. MECH: a 3D mech arena in the browser"
 description: Pilot a mech, build turrets and destroy the enemy base, alone or with friends in teams of up to five.
 slug: mech-vs-mech
+icon: /img/projects/mech-vs-mech.png
+cover: /img/mech-vs-mech.jpg
 date: 2026-07-14T12:25:13Z
 tags: [Games, three.js]
 ---

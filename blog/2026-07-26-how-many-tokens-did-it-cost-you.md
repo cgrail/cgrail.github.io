@@ -2,6 +2,7 @@
 title: How many tokens did it cost you to...
 description: "People now assume that the app you just shared was built with AI. They are usually right — but the token count is the least interesting part of it."
 slug: how-many-tokens-did-it-cost-you
+icon: 🪙
 tags: [AI, Tokens, LLM]
 image: /img/how-many-tokens.jpg
 ---

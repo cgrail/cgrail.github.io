@@ -2,6 +2,8 @@
 title: "Display Grail: switch your displays with one click"
 description: A Mac menu bar app that switches between the MacBook display and external displays, and remembers the mode for each display.
 slug: display-grail
+icon: /img/projects/display-grail.png
+cover: /img/display-grail.png
 date: 2026-12-23T17:16:02Z
 tags: [macOS]
 ---

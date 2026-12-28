@@ -2,6 +2,7 @@
 title: "grailskill: teach Claude how I develop"
 description: A small Claude Code plugin with my rules for code, tests, wording and commits, so that I don't repeat them in every project.
 slug: grailskill
+icon: 🧠
 date: 2026-11-15T17:37:14Z
 tags: [AI, Claude Code]
 ---

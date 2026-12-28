@@ -2,6 +2,7 @@
 title: The commands you use most, in every directory
 description: A fish shell extension that shows your most used commands of the current directory and puts them on the prompt with Ctrl and a number.
 slug: fish-commands-in-directory
+icon: 🐟
 date: 2026-10-21T11:26:03Z
 tags: [fish, Terminal]
 ---

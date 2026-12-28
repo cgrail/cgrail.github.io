@@ -2,6 +2,7 @@
 title: "Micro E-Racer: tiny electric cars on the kitchen table"
 description: A multiplayer 3D racing game for the browser, iPhone, iPad and Apple Watch, where being first is the hardest place.
 slug: micro-e-racer
+icon: /img/projects/micro-e-racer.png
 date: 2026-10-10T10:15:10Z
 tags: [Games, three.js, iOS]
 ---
