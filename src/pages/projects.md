@@ -9,7 +9,7 @@ Things I build in my free time. All of them are on [GitHub](https://github.com/c
 
 ## Mac apps
 
-- **[clotainer](https://grails.de/clotainer/)**: work on many Git projects at once. Each project and worktree gets its own VS Code in its own Linux container. [Read the blog post](/blog/clotainer/) or see the [source](https://github.com/cgrail/clotainer).
+- **[clotainer](https://grails.de/clotainer/)**: run coding agents in sandboxes, without access to your personal files. Each project and worktree gets its own VS Code in its own sandbox, all in one window. [Read the blog post](/blog/clotainer/) or see the [source](https://github.com/cgrail/clotainer).
 - **[Git Grail](https://github.com/cgrail/git-grail)**: a Git client for people who work on many branches at the same time. Each branch gets its own worktree. [Read the blog post](/blog/git-grail/).
 - **[Display Grail](https://github.com/cgrail/display-grail)**: a menu bar app that switches between the MacBook display and external displays with one click. [Read the blog post](/blog/display-grail/).
 - **[GrailSync](https://github.com/cgrail/grailsync)**: compare a folder on the Mac with a folder on a server, see what would change, then sync. [Read the blog post](/blog/grailsync/).
