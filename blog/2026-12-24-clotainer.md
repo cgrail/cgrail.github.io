@@ -1,8 +1,8 @@
 ---
-title: "Code Grail: secure sandboxes for all of your projects in one window"
-description: Code Grail is a Mac app that gives each Git project and worktree its own VS Code in its own sandbox.
-slug: code-grail
-image: /img/code-grail-sketch.jpg
+title: "clotainer: secure sandboxes for all of your projects in one window"
+description: clotainer is a Mac app that gives each Git project and worktree its own VS Code in its own sandbox.
+slug: clotainer
+image: /img/clotainer-sketch.jpg
 tags: [AI, Git, macOS]
 ---
 
@@ -10,13 +10,13 @@ Coding agents make it easy to work on many things at the same time. One agent fi
 
 Security is the other problem. Each of those agents runs on my Mac, as my user. It can read my personal files, my keys and all my other projects, and one wrong command or one bad package can delete them or send them to someone else.
 
-[Code Grail](https://grails.de/code-grail/) is my answer to both problems. It is a Mac app that puts all projects in one window and runs each of them in its own sandbox. An agent in a sandbox can work on its project, but it cannot read your personal files or your other projects.
+[clotainer](https://grails.de/clotainer/) is my answer to both problems. It is a Mac app that puts all projects in one window and runs each of them in its own sandbox. An agent in a sandbox can work on its project, but it cannot read your personal files or your other projects.
 
 {/* truncate */}
 
 <iframe
-  src="https://www.youtube-nocookie.com/embed/S--SMe6OHUU"
-  title="Run Claude in a sandbox for each project: Code Grail"
+  src="https://www.youtube-nocookie.com/embed/-xd4Y8AvzpU"
+  title="Containers for Coding Agents made simple: clotainer"
   style={{width: '100%', aspectRatio: '16 / 9', border: 0}}
   allow="encrypted-media; picture-in-picture; web-share"
   referrerPolicy="strict-origin-when-cross-origin"
@@ -28,13 +28,13 @@ Security is the other problem. Each of those agents runs on my Mac, as my user. 
 
 The sidebar lists your projects and their Git worktrees. Select one, and its editor, terminal, Git history and GitHub page are there.
 
-![The Home page of Code Grail: the projects in the sidebar, and Live Map with the pull requests and commits of a repository](/img/code-grail-home.png)
+![The Home page of clotainer: the projects in the sidebar, and Live Map with the pull requests and commits of a repository](/img/clotainer-home.png)
 
-![The Git page of a project: the history with the pictures of the authors, the changed files of a commit and the diff of a file](/img/code-grail-git.png)
+![The Git page of a project: the history with the pictures of the authors, the changed files of a commit and the diff of a file](/img/clotainer-git.png)
 
-A worktree is a second folder of the same repository with a different branch checked out. That fits agents well, because two of them can work on two branches and never touch each other's files. In Code Grail, a new branch, a remote branch or a pull request becomes a worktree in a few clicks.
+A worktree is a second folder of the same repository with a different branch checked out. That fits agents well, because two of them can work on two branches and never touch each other's files. In clotainer, a new branch, a remote branch or a pull request becomes a worktree in a few clicks.
 
-![The Overview page of a project: the buttons for git and worktrees, the commands, the git history and the sandbox](/img/code-grail-overview.png)
+![The Overview page of a project: the buttons for git and worktrees, the commands, the git history and the sandbox](/img/clotainer-overview.png)
 
 When Claude Code waits for you or is done, its folder shows a bell in the sidebar. So you can look at something else until an agent needs you.
 
@@ -42,17 +42,17 @@ When Claude Code waits for you or is done, its folder shows a bell in the sideba
 
 Each worktree gets its own VS Code, and that VS Code runs in its own sandbox. You select the kind of sandbox for each folder.
 
-![A hand-drawn sketch of Code Grail: two projects and a pull request worktree, each in its own sandbox, without access to Downloads, Photos or other projects](/img/code-grail-sketch.jpg)
+![A hand-drawn sketch of clotainer: two projects and a pull request worktree, each in its own sandbox, without access to Downloads, Photos or other projects](/img/clotainer-sketch.jpg)
 
 **Mac Sandbox** is the default for a new project. VS Code and the agent run on your Mac, in the sandbox that is part of macOS. It starts in seconds and uses the tools you already have, like Homebrew and Node.js, but it cannot change them. An agent in there can change its worktree and the `.git` folder of the project. It cannot read your personal files, your other projects or the Keychain.
 
-**Container** is the most secure option. The agent gets its own Linux system, so everything it installs stays in there. By default, a container can reach every host on the internet. If you know which hosts a project needs, you can limit it to those. If the firewall then blocks something you need, you can allow it with one click. You don't need Docker for this. Code Grail uses [`container`](https://github.com/apple/container), Apple's free tool for Linux containers on the Mac.
+**Container** is the most secure option. The agent gets its own Linux system, so everything it installs stays in there. By default, a container can reach every host on the internet. If you know which hosts a project needs, you can limit it to those. If the firewall then blocks something you need, you can allow it with one click. You don't need Docker for this. clotainer uses [`container`](https://github.com/apple/container), Apple's free tool for Linux containers on the Mac.
 
 **macOS VM** is for work that doesn't fit in the other two, for example an Xcode build. It needs much more disk space and memory.
 
 You can also select **Mac**, which runs everything without a sandbox. The app warns you about that.
 
-![The Sandbox card in Overview: Mac Sandbox, Container, macOS VM and Mac compared, with the settings and the use of the container below](/img/code-grail-sandbox.png)
+![The Sandbox card in Overview: Mac Sandbox, Container, macOS VM and Mac compared, with the settings and the use of the container below](/img/clotainer-sandbox.png)
 
 ## What the sandbox does not do
 
@@ -68,7 +68,7 @@ I think that is a good trade for daily work, but you should know about it.
 
 You need a Mac with Apple silicon and macOS 26 or later.
 
-1. [Download Code Grail](https://github.com/cgrail/code-grail/releases/latest/download/CodeGrail.dmg) and drag it to **Applications**.
+1. [Download clotainer](https://github.com/cgrail/clotainer/releases/latest/download/clotainer.dmg) and drag it to **Applications**.
 2. Start it. The app checks what is missing and helps you install it.
 3. Select the folder with your projects.
 
@@ -76,4 +76,4 @@ The Mac Sandbox needs the VS Code app. For containers, you also need Apple's `co
 
 The first start of a Mac Sandbox downloads the VS Code server, and later starts take seconds. The first start of a container takes some minutes, because the app builds the image.
 
-The app is young: the first commit is from December 18. The [documentation](https://grails.de/code-grail/) describes all features, and the source is on [GitHub](https://github.com/cgrail/code-grail). If something breaks or is missing, [open an issue](https://github.com/cgrail/code-grail/issues).
+The app is young: the first commit is from December 18. The [documentation](https://grails.de/clotainer/) describes all features, and the source is on [GitHub](https://github.com/cgrail/clotainer). If something breaks or is missing, [open an issue](https://github.com/cgrail/clotainer/issues).
