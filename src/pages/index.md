@@ -8,7 +8,7 @@ import Intro from './_intro.md';
 
 # Hi, I'm Chris! 👋
 
-<img src="/img/christian-grail.png" alt="Christian Grail" width="200" />
+<img src="/img/christian-grail.webp" alt="Christian Grail" width="200" />
 
 <Intro />
 

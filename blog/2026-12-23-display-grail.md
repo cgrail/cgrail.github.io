@@ -10,7 +10,7 @@ At the desk, I want only the big display. In a meeting room, I want to mirror my
 
 {/* truncate */}
 
-![The Display Grail menu with the modes Both Displays, External Display Only and Mirror MacBook to External Display](/img/display-grail.png)
+![The Display Grail menu with the modes Both Displays, External Display Only and Mirror MacBook to External Display](/img/display-grail.webp)
 
 It has three modes:
 

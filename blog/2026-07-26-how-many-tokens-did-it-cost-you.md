@@ -6,7 +6,7 @@ tags: [AI, Tokens, LLM]
 image: /img/how-many-tokens.jpg
 ---
 
-![Two people sitting at a bar table looking at a phone, one of them asking "How many tokens did it cost you to..."](/img/how-many-tokens.jpg)
+![Two people sitting at a bar table looking at a phone, one of them asking "How many tokens did it cost you to..."](/img/how-many-tokens.webp)
 
 "How many tokens did it cost you to...?"
 

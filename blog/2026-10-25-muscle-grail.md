@@ -11,7 +11,7 @@ Many gyms are in a basement or under a steel roof. Your phone has no signal, and
 
 {/* truncate */}
 
-![Muscle Grail on the Mac, the Apple Watch and the iPhone](/img/muscle-grail.png)
+![Muscle Grail on the Mac, the Apple Watch and the iPhone](/img/muscle-grail.webp)
 
 ## Plan at the desk, train at the gym
 

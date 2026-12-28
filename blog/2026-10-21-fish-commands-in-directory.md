@@ -18,7 +18,7 @@ recent commands: 1. npm run build (42x)   2. npm test (31x)   3. docker compose 
 
 Press `Ctrl`+`1` to put `npm run build` on the prompt, then `Enter` to run it. Nothing runs by itself.
 
-![A fish prompt with the line "recent commands: 1. npm install (1x)" above it](/img/fish-commands.png)
+![A fish prompt with the line "recent commands: 1. npm install (1x)" above it](/img/fish-commands.webp)
 
 ## How it works
 

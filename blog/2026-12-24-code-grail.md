@@ -28,13 +28,13 @@ Security is the other problem. Each of those agents runs on my Mac, as my user. 
 
 The sidebar lists your projects and their Git worktrees. Select one, and its editor, terminal, Git history and GitHub page are there.
 
-![The Home page of Code Grail: the projects in the sidebar, and Live Map with the pull requests and commits of a repository](/img/code-grail-home.png)
+![The Home page of Code Grail: the projects in the sidebar, and Live Map with the pull requests and commits of a repository](/img/code-grail-home.webp)
 
-![The Git page of a project: the history with the pictures of the authors, the changed files of a commit and the diff of a file](/img/code-grail-git.png)
+![The Git page of a project: the history with the pictures of the authors, the changed files of a commit and the diff of a file](/img/code-grail-git.webp)
 
 A worktree is a second folder of the same repository with a different branch checked out. That fits agents well, because two of them can work on two branches and never touch each other's files. In Code Grail, a new branch, a remote branch or a pull request becomes a worktree in a few clicks.
 
-![The Overview page of a project: the buttons for git and worktrees, the commands, the git history and the sandbox](/img/code-grail-overview.png)
+![The Overview page of a project: the buttons for git and worktrees, the commands, the git history and the sandbox](/img/code-grail-overview.webp)
 
 When Claude Code waits for you or is done, its folder shows a bell in the sidebar. So you can look at something else until an agent needs you.
 
@@ -42,7 +42,7 @@ When Claude Code waits for you or is done, its folder shows a bell in the sideba
 
 Each worktree gets its own VS Code, and that VS Code runs in its own sandbox. You select the kind of sandbox for each folder.
 
-![A hand-drawn sketch of Code Grail: two projects and a pull request worktree, each in its own sandbox, without access to Downloads, Photos or other projects](/img/code-grail-sketch.jpg)
+![A hand-drawn sketch of Code Grail: two projects and a pull request worktree, each in its own sandbox, without access to Downloads, Photos or other projects](/img/code-grail-sketch.webp)
 
 **Mac Sandbox** is the default for a new project. VS Code and the agent run on your Mac, in the sandbox that is part of macOS. It starts in seconds and uses the tools you already have, like Homebrew and Node.js, but it cannot change them. An agent in there can change its worktree and the `.git` folder of the project. It cannot read your personal files, your other projects or the Keychain.
 
@@ -52,7 +52,7 @@ Each worktree gets its own VS Code, and that VS Code runs in its own sandbox. Yo
 
 You can also select **Mac**, which runs everything without a sandbox. The app warns you about that.
 
-![The Sandbox card in Overview: Mac Sandbox, Container, macOS VM and Mac compared, with the settings and the use of the container below](/img/code-grail-sandbox.png)
+![The Sandbox card in Overview: Mac Sandbox, Container, macOS VM and Mac compared, with the settings and the use of the container below](/img/code-grail-sandbox.webp)
 
 ## What the sandbox does not do
 
