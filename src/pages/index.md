@@ -6,9 +6,14 @@ hide_table_of_contents: true
 
 import Intro from './_intro.md';
 
+<div className="panel">
+  <div className="bubble">
+
 # Hi, I'm Chris! 👋
 
-<img src="/img/christian-grail.png" alt="Christian Grail" width="200" />
+  </div>
+  <img src="/img/christian-grail.png" alt="Christian Grail" width="400" height="400" />
+</div>
 
 <Intro />
 

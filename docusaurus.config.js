@@ -13,6 +13,7 @@ export default {
     ['classic', {
       docs: false,
       blog: { blogTitle: 'Blog', blogDescription: 'Blog of Christian Grail', onUntruncatedBlogPosts: 'ignore' },
+      theme: { customCss: './src/css/custom.css' },
     }],
   ],
   themeConfig: {
